@@ -1,18 +1,18 @@
 {
   "total_repos_analyzed": 145,
-  "total_lines_added": 1238717,
-  "total_commits": 3067,
+  "total_lines_added": 1242538,
+  "total_commits": 3072,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 715004,
+      "lines_added": 716510,
       "percentage": 57.7,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "lines_added": 364651,
-      "percentage": 29.4,
+      "lines_added": 366966,
+      "percentage": 29.5,
       "color": "#f1e05a"
     },
     {
@@ -24,7 +24,7 @@
     {
       "name": "Dart",
       "lines_added": 47826,
-      "percentage": 3.9,
+      "percentage": 3.8,
       "color": "#00B4AB"
     },
     {
@@ -497,19 +497,19 @@
       "lang_lines": {}
     },
     "BassRhombus/BetterTickets": {
-      "last_sha": "584191c873890d9ae50f24494589a7efc5921821",
-      "total_commits": 90,
-      "total_lines": 21457,
+      "last_sha": "898eeb4d3c8385a95f19fdb8f2c8223635112103",
+      "total_commits": 92,
+      "total_lines": 23748,
       "lang_lines": {
-        "JavaScript": 21457
+        "JavaScript": 23748
       }
     },
     "BassRhombus/New-folder": {
-      "last_sha": "952882be6f338274f789ffec0ba39108e2b0d31d",
-      "total_commits": 141,
-      "total_lines": 48573,
+      "last_sha": "2c8138fa23d79cde2dd1f8afcb598a4a4094fd60",
+      "total_commits": 143,
+      "total_lines": 50079,
       "lang_lines": {
-        "TypeScript": 48035,
+        "TypeScript": 49541,
         "JavaScript": 538
       }
     },
@@ -1257,11 +1257,11 @@
       }
     },
     "BassRhombus/BOT-0054": {
-      "last_sha": "33e59428976f9f796d626035ad8147d9ffd935cf",
-      "total_commits": 5,
-      "total_lines": 6410,
+      "last_sha": "a7bc90c3be84fd0afaaa11c702a867ec3bf0dbb4",
+      "total_commits": 6,
+      "total_lines": 6434,
       "lang_lines": {
-        "JavaScript": 6410
+        "JavaScript": 6434
       }
     }
   }
